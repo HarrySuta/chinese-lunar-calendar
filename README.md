@@ -26,6 +26,10 @@ pnpm dev      # http://localhost:3000
 pnpm build    # 生产构建
 ```
 
+## 部署
+
+Vercel 导入仓库即可，框架自动识别为 Next.js，构建命令 `pnpm build`，无额外配置。
+
 ## 目录结构
 
 ```
